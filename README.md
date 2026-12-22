@@ -625,3 +625,26 @@ Signed Martin Hale, with a photograph of flowers against the fence.
 | Restore mouse capture | Click the game |Martin describes the first house as empty for months. The birthday music there remains part of the unexplained threat.  
 The earlier poster and independently generated archive portraits share names but differ in likeness.  
 The final scare is an ending sting. No additional playable attack or death state follows the journalist conversation.
+
+---
+
+## 🤝 **Contributing**
+
+Contributions are always welcome! Please follow these steps:
+
+1. Fork the repository.  
+2. Create a new branch (`git checkout -b feature/your-feature`).  
+3. Commit your changes (`git commit -m 'Add your message'`).  
+4. Push to the branch (`git push origin feature/your-feature`).  
+5. Open a pull request.  
+
+---
+
+## 🛡️ License
+
+This project is shared publicly for learning and inspiration purposes only.
+
+❌ You may **NOT** copy, reuse, redistribute, or modify this code.  
+✅ You may view and learn from the code.
+
+Copyright © | All rights reserved
