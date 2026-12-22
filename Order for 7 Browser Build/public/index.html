@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/png" href="assets/favicon.png"><title>Order for Seven</title><link rel="stylesheet" href="style.css"><script src="game.js" defer></script></head>
+<body><main id="game">
+<button id="beginGame" disabled>Loading…</button><div id="world"></div><div id="film"></div><div id="black"></div>
+<section id="menu" class="screen" hidden><h1>Order for 7</h1><nav aria-label="Main menu"><button id="start" aria-label="Start" disabled>Loading…</button><button id="settingsMenu">Settings</button></nav></section>
+<section id="pause" class="screen quiet" hidden><h2>Paused</h2><nav><button id="resume">Resume</button><button id="settingsPause">Settings</button><button id="restart">Restart game</button></nav></section>
+<section id="settings" class="screen quiet" hidden><h2>Settings</h2>
+<label class="volume" for="volume">Game volume <output id="volumeValue" for="volume">100%</output></label>
+<input id="volume" type="range" min="50" max="100" step="1" value="100">
+<label class="volume" for="sensitivity">Mouse sensitivity <output id="sensitivityValue" for="sensitivity">100%</output></label>
+<input id="sensitivity" type="range" min="25" max="200" step="5" value="100">
+<nav><button id="back">Back</button><button id="restartSettings">Restart game</button></nav></section>
+<div id="introText" hidden aria-live="polite"></div>
+<button id="recapture" hidden>Click to return to the game<span>or press Esc to pause and open Settings</span></button>
+<section id="end" class="screen quiet" hidden><h2>The End</h2></section>
+<div id="hud" hidden><aside id="diary"><div id="task"></div></aside><div id="cross"></div><div id="prompt"></div><div id="subtitle" role="status"></div><div id="keys"></div><div id="nav" hidden><span id="arrow">↑</span><span id="destination"></span><small id="meters"></small></div></div>
+<section id="read" hidden aria-label="Paper note"><article><h2 id="paperTitle"></h2><img id="paperImage" alt=""><div id="paperText"></div></article><button id="closePaper">Put it down <small>E</small></button></section>
+
+<div id="error"  class="screen quiet" hidden></div>
+</main></body></html>
