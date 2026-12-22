@@ -622,13 +622,6 @@ Signed Martin Hale, with a photograph of flowers against the fence.
 | Drive | Hold W |
 | Stop the truck | Release W |
 | Pause | Escape |
-| Restore mouse capture | Click the game |
-
-## Continuity notes
-
-The fixed numbers are six children, six offerings, seven pizzas, and one intended seventh sacrifice. Keep route changes aligned with the evidence.  
-The caller disconnects during the phone scene. Later You says “I just hung up and went back to work.” This can be understood as putting down the receiver afterward.  
-The morning discovery follows the deliveries, but the game does not identify who reported the remains or what led police to the slab.  
-Martin describes the first house as empty for months. The birthday music there remains part of the unexplained threat.  
+| Restore mouse capture | Click the game |Martin describes the first house as empty for months. The birthday music there remains part of the unexplained threat.  
 The earlier poster and independently generated archive portraits share names but differ in likeness.  
 The final scare is an ending sting. No additional playable attack or death state follows the journalist conversation.
